@@ -1,0 +1,79 @@
+.mobile-wrapper {
+    max-width: 480px;
+    /* Mobile width constraint */
+    margin: 0 auto;
+    background: #f9f9f9;
+    min-height: 100vh;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    /* Make it pop on desktop */
+}
+
+@media (prefers-color-scheme: dark) {
+    .mobile-wrapper {
+        background: #121212;
+    }
+}
+
+.mobile-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+    .mobile-header {
+        background: rgba(18, 18, 18, 0.95);
+        border-bottom-color: rgba(255, 255, 255, 0.05);
+    }
+}
+
+.mobile-header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: #1a1a1a;
+    flex: 1;
+    text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+    .mobile-header h1 {
+        color: #fff;
+    }
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    padding: 8px;
+    margin-left: -8px;
+    cursor: pointer;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (prefers-color-scheme: dark) {
+    .back-btn {
+        color: #fff;
+    }
+}
+
+.header-spacer {
+    width: 40px;
+    /* Approximate width of back button for balance */
+}
+
+.mobile-content {
+    padding-bottom: 100px;
+    /* Space for sticky footer */
+}

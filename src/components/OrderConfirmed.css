@@ -1,0 +1,105 @@
+.order-confirmed {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.success-animation {
+    width: 80px;
+    height: 80px;
+    background: #22c55e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    color: white;
+    animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.success-animation svg {
+    width: 40px;
+    height: 40px;
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.order-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.locked-state {
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+}
+
+.locked-state::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid #22c55e;
+    border-radius: 16px;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.locked-badge {
+    font-size: 12px;
+    background: #e6f7ed;
+    color: #1b8a4a;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+    float: right;
+}
+
+@media (prefers-color-scheme: dark) {
+    .locked-badge {
+        background: #1b3a29;
+        color: #4ade80;
+    }
+}
+
+.secondary-btn {
+    width: 100%;
+    padding: 16px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    color: #1a1a1a;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+@media (prefers-color-scheme: dark) {
+    .secondary-btn {
+        background: transparent;
+        border-color: #333;
+        color: white;
+    }
+}
+
+.text-btn {
+    background: none;
+    border: none;
+    color: #666;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 8px;
+}

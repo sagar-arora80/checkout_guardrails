@@ -1,0 +1,533 @@
+.checkout-content {
+    padding: 20px;
+}
+
+.checkout-section {
+    margin-bottom: 32px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.edit-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: #000;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0;
+    text-decoration: underline;
+}
+
+/* Address Card */
+.address-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+.address-icon {
+    width: 32px;
+    height: 32px;
+    background: #f5f5f5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a1a1a;
+}
+
+.address-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.address-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.address-text {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Order Item Detail */
+.order-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.item-qty {
+    font-weight: 600;
+    color: #1a1a1a;
+    min-width: 24px;
+}
+
+.item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-name {
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.item-desc {
+    font-size: 13px;
+    color: #888;
+    margin-top: 2px;
+}
+
+.item-price {
+    font-weight: 500;
+    color: #1a1a1a;
+}
+
+/* Cutlery Toggle */
+.cutlery-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    padding: 12px 0;
+}
+
+.toggle-label {
+    font-size: 15px;
+    color: #1a1a1a;
+}
+
+.toggle-switch {
+    width: 48px;
+    height: 28px;
+    background: #e5e5e5;
+    border-radius: 14px;
+    border: none;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s;
+    padding: 2px;
+}
+
+.toggle-switch.active {
+    background: #1a1a1a;
+}
+
+.toggle-knob {
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-switch.active .toggle-knob {
+    transform: translateX(20px);
+}
+
+/* Payment Card */
+.payment-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+.payment-icon {
+    width: 40px;
+    height: 24px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+}
+
+.payment-details {
+    flex: 1;
+    font-weight: 500;
+    color: #1a1a1a;
+    font-size: 15px;
+}
+
+.payment-check {
+    color: #22c55e;
+}
+
+/* Totals */
+.totals-section {
+    border-top: 1px solid #e5e5e5;
+    padding-top: 20px;
+    margin-bottom: 24px;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #666;
+}
+
+.grand-total {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-top: 12px;
+}
+
+/* P1-E: Commitment Reminder */
+.commitment-reminder {
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 8px;
+    line-height: 1.3;
+    padding: 0 4px;
+}
+
+/* Sticky Footer */
+.sticky-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 12px 16px 24px;
+    /* Reduced padding */
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+    border-top: 1px solid #f0f0f0;
+    max-width: 480px;
+    margin: 0 auto;
+    z-index: 100;
+}
+
+.place-order-btn {
+    width: 100%;
+    padding: 16px;
+    /* Slightly reduced */
+    background: #1a1a1a;
+    color: white;
+    border: 2px solid transparent;
+    /* Prepare for border */
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, border-color 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* Lift button off footer */
+}
+
+/* ETA Section */
+.eta-section {
+    margin-bottom: 32px;
+    background: #fff8f6;
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid #ffebe6;
+    text-align: center;
+}
+
+.eta-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #666;
+}
+
+.eta-range {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 8px 0 4px;
+    color: #1a1a1a;
+}
+
+.eta-context {
+    font-size: 15px;
+    color: #e05242;
+    /* Alert color */
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.eta-confidence {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 4px;
+    /* Reduced to connect with subtext */
+}
+
+.confidence-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #ccc;
+}
+
+.confidence-dot.moderate {
+    background-color: #f59e0b;
+    /* Amber for moderate */
+}
+
+/* P1 Enhancements Styles */
+
+/* P1-A: Risk Banner */
+.risk-banner {
+    background: #fdf6b2;
+    /* Light yellow neutral */
+    padding: 12px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+    .risk-banner {
+        background: #3f3915;
+    }
+}
+
+.risk-icon {
+    font-size: 16px;
+    margin-top: 1px;
+}
+
+.risk-text {
+    color: #4a4a4a;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+/* P1-B: ETA Updates */
+.eta-subtext {
+    font-size: 13px;
+    color: #666;
+    margin: 4px 0 16px;
+    text-align: center;
+}
+
+.eta-disclaimer {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #888;
+    margin: 0;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+/* P1-C: Fairness Cue */
+.fairness-cue {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #555;
+    background: rgba(0, 0, 0, 0.03);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+    .fairness-cue {
+        background: rgba(255, 255, 255, 0.05);
+        color: #aaa;
+    }
+}
+
+.info-icon {
+    font-size: 14px;
+}
+
+/* P1-D: Fee Explanation */
+.fee-label-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.info-icon-small {
+    width: 16px;
+    height: 16px;
+    background: #e0e0e0;
+    color: #666;
+    border-radius: 50%;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: help;
+}
+
+.tooltip-container {
+    position: relative;
+    display: inline-flex;
+}
+
+.tooltip-text {
+    visibility: hidden;
+    width: 200px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px;
+    position: absolute;
+    z-index: 10;
+    bottom: 125%;
+    /* Position above */
+    left: 50%;
+    margin-left: -100px;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    line-height: 1.4;
+}
+
+/* Arrow for tooltip */
+.tooltip-text::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.tooltip-container:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* P1-E: Commitment Reminder */
+.commitment-reminder {
+    font-size: 11px;
+    /* Smaller to save space */
+    color: #888;
+    text-align: center;
+    margin-bottom: 8px;
+    line-height: 1.3;
+    padding: 0 4px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+
+/* Dark Mode Overrides */
+@media (prefers-color-scheme: dark) {
+
+    h3,
+    .item-name,
+    .item-price,
+    .address-label,
+    .toggle-label,
+    .payment-details,
+    .grand-total {
+        color: #fff;
+    }
+
+    .address-text,
+    .item-desc,
+    .total-row,
+    .eta-subtext {
+        color: #a0a0a0;
+    }
+
+    .address-card,
+    .payment-card {
+        background: #1e1e1e;
+        border-color: #333;
+    }
+
+    .address-icon,
+    .payment-icon {
+        background: #2a2a2a;
+        color: #fff;
+    }
+
+    .edit-btn {
+        color: #ccc;
+    }
+
+    .order-item {
+        border-bottom-color: #333;
+    }
+
+    .item-qty {
+        color: #fff;
+    }
+
+    .toggle-switch {
+        background: #333;
+    }
+
+    .toggle-switch.active {
+        background: #fff;
+    }
+
+    .toggle-switch.active .toggle-knob {
+        background: #000;
+    }
+
+    .sticky-footer {
+        background: #121212;
+        border-top-color: #333;
+    }
+
+    .risk-banner {
+        background: #1a1a1a;
+    }
+
+    .risk-text {
+        color: #ccc;
+    }
+
+    .commitment-reminder {
+        color: #999;
+    }
+}
